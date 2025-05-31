@@ -6,3 +6,4 @@ These are the current list of categories that we want to recognize:
 - Indian food - 50 foods * 10 images * 5 captions
 - Indian festivals - 20 festivals * 10 images * 5 captions
 - Indian sports
+- Indian state costumes
