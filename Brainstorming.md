@@ -3,6 +3,7 @@
 - Image captioning from Google Cloud ([link](https://www.cloudskillsboost.google/course_templates/542))
 - Microsoft Image Captioning (link)
 - Huggingface (link)
+- Text to Image Search using standard Open AI CLIP Model + FAISS vector store ([link](https://medium.com/aimonks/semantic-search-hands-on-text-to-image-search-using-clip-and-faiss-c1d387f66d00))
 
 
 ## Architectures
