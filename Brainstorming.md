@@ -11,6 +11,7 @@
 - YOLOv3 encoder + Llama 2 decoder
 - finetune existing VLM eg. Llama 3.2 vision instruct
 - Frontend+integrate with chainlit? (possibly choose 10 images from google, display them, get the prediction from our backend, display captions, accept a thumbs up/down feedback from user? If thumbs down, accept alternate caption and add image+caption to folder in S3 bucket, this will be part of next re-training data?)
+- Monitoring (Prometheus/Grafana?)
 
 ## Deliverables
 1. Slides
