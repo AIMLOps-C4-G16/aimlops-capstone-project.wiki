@@ -26,15 +26,15 @@
 5. Where will the images be stored? S3 bucket?
 
 ## Meeting Minutes
-###Capstone Session 0
-Gemini 2, 2.50 Flashlight
-Chainlit+LangChain, Streamlit (UI + user session management + message history)
-Unsloth (finetuning)
-AWS free tier + S3 bucket + MLFlow
+### Capstone Session 0
+* Gemini 2, 2.50 Flashlight
+* Chainlit+LangChain, Streamlit (UI + user session management + message history)
+* Unsloth (finetuning)
+* AWS free tier + S3 bucket + MLFlow
 
-###Capstone Session 1
-Google veo 0
-OpenAI o3 pro
-(pls add missing points)
+### Capstone Session 1
+* Google veo 0
+* OpenAI o3 pro
+* (pls add missing points)
 
 ###Capstone Session 2
