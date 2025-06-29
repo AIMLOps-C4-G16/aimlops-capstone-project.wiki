@@ -17,3 +17,10 @@
 3. Architecture Diagram
 4. Demo, Code
 5. Single diagram showing the project and result (if possible like a jamboard)
+
+## Discussion with team+mentor
+1. Realtime images
+2. User feedback
+3. Retraining with fresh data
+4. While evaluating the model, do we consider all 5 captions per image (considering we used just 1 for training)
+5. Where will the images be stored? S3 bucket?
