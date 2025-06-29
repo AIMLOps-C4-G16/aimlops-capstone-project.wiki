@@ -11,7 +11,7 @@
 - YOLOv3 encoder + Llama 2 decoder
 - finetune existing VLM eg. Llama 3.2 vision instruct
 - Frontend+integrate with chainlit? (possibly choose 10 images from google, display them, get the prediction from our backend, display captions, accept a thumbs up/down feedback from user? If thumbs down, accept alternate caption and add image+caption to folder in S3 bucket, this will be part of next re-training data?)
-- Monitoring (Prometheus/Grafana?) (Mahesh Shinde)
+- Monitoring (Prometheus/Grafana?) (**Mahesh Shinde**)
 - Test Framework
 
 ## Deliverables
@@ -19,7 +19,7 @@
 2. Project Report
 3. Architecture Diagram
 4. Demo, Code, Tests
-5. Observability (Mahesh Shinde)
+5. Observability (**Mahesh Shinde**)
 6. Single diagram showing the project and result (if possible like a jamboard)
 
 ## Discussion points with team+mentor
@@ -42,6 +42,6 @@
 * (pls add missing points)
 
 ### Capstone Session 2
-* CLIP discussion Wednesday (Collins, Sindhu)
-* Dataset (Rupesh, Deepa, <pls add>)
-* UI (Deepa, Eshwar, <pls add>)
+* CLIP discussion Wednesday (**Collins, Sindhu**)
+* Dataset (**Rupesh, Deepa**, <pls add>)
+* UI (**Deepa, Eshwar**, <pls add>)
