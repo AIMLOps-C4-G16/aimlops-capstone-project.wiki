@@ -28,7 +28,7 @@
 
 ## Meeting Minutes
 ### Capstone Session 0
-* Gemini 2, 2.50 Flashlight
+* Gemini 2, 2.50 Flash-lite
 * Chainlit+LangChain, Streamlit (UI + user session management + message history)
 * Unsloth (finetuning)
 * AWS free tier + S3 bucket + MLFlow
