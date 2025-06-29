@@ -12,13 +12,15 @@
 - finetune existing VLM eg. Llama 3.2 vision instruct
 - Frontend+integrate with chainlit? (possibly choose 10 images from google, display them, get the prediction from our backend, display captions, accept a thumbs up/down feedback from user? If thumbs down, accept alternate caption and add image+caption to folder in S3 bucket, this will be part of next re-training data?)
 - Monitoring (Prometheus/Grafana?)
+- Test Framework
 
 ## Deliverables
 1. Slides
 2. Project Report
 3. Architecture Diagram
-4. Demo, Code
-5. Single diagram showing the project and result (if possible like a jamboard)
+4. Demo, Code, Tests
+5. Observability
+6. Single diagram showing the project and result (if possible like a jamboard)
 
 ## Discussion points with team+mentor
 1. Realtime images
