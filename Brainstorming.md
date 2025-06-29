@@ -19,7 +19,7 @@
 4. Demo, Code
 5. Single diagram showing the project and result (if possible like a jamboard)
 
-## Discussion with team+mentor
+## Discussion points with team+mentor
 1. Realtime images
 2. User feedback
 3. Retraining with fresh data
