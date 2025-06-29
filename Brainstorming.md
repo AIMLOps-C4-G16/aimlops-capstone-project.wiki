@@ -12,8 +12,8 @@
 - finetune existing VLM eg. Llama 3.2 vision instruct
 
 ## Deliverables
-Slides
-Project Report
-Architecture Diagram
-Demo, Code
-Single diagram showing the project and result (if possible)
+1. Slides
+2. Project Report
+3. Architecture Diagram
+4. Demo, Code
+5. Single diagram showing the project and result (if possible)
