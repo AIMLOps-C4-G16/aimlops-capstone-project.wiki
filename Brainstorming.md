@@ -40,3 +40,4 @@
 * (pls add missing points)
 
 ### Capstone Session 2
+* CLIP discussion Wednesday
