@@ -37,4 +37,4 @@
 * OpenAI o3 pro
 * (pls add missing points)
 
-###Capstone Session 2
+### Capstone Session 2
