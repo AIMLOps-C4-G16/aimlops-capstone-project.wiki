@@ -18,9 +18,10 @@
 1. Slides
 2. Project Report
 3. Architecture Diagram
-4. Demo, Code, Tests
-5. Observability (**Mahesh Shinde**)
-6. Single diagram showing the project and result (if possible like a jamboard)
+4. Demo, Code
+5. Tests
+6. Observability (**Mahesh Shinde**)
+7. Single diagram showing the project and result (if possible like a jamboard)
 
 ## Discussion points with team+mentor
 1. Realtime images
