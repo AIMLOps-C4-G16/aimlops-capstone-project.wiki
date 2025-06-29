@@ -10,3 +10,10 @@
 
 - YOLOv3 encoder + Llama 2 decoder
 - finetune existing VLM eg. Llama 3.2 vision instruct
+
+## Deliverables
+Slides
+Project Report
+Architecture Diagram
+Demo, Code
+Single diagram showing the project and result (if possible)
