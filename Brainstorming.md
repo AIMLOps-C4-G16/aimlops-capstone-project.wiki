@@ -43,5 +43,5 @@
 
 ### Capstone Session 2
 * CLIP discussion Wednesday (**Collins, Sindhu**)
-* Dataset (**Rupesh, Deepa**, <pls add>)
-* UI (**Deepa, Eshwar**, <pls add>)
+* Dataset (**Rupesh, Deepa**, **Zafar**)
+* UI (**Deepa, Eshwar**, pls add)
