@@ -16,4 +16,4 @@
 2. Project Report
 3. Architecture Diagram
 4. Demo, Code
-5. Single diagram showing the project and result (if possible)
+5. Single diagram showing the project and result (if possible like a jamboard)
