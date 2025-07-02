@@ -2,7 +2,7 @@
 
 ### Original Paper for CLIP : 
 **Learning Transferable Visual Models From Natural Language Supervision**
-[link](_https://arxiv.org/pdf/2103.00020_)
+[link](https://arxiv.org/pdf/2103.00020)
 
 ### Paper where CLIP gets leveraged for Image generation:
 **Hierarchical Text-Conditional**
