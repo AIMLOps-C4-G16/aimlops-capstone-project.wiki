@@ -1,5 +1,7 @@
 * /
 * /health: -> status
+
+* /available_models: -> dict[string]
 * /select_model: string -> status
 
 * /caption: image_file -> list[string]
