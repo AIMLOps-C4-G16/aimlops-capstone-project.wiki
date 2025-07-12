@@ -1,8 +1,4 @@
 * GET /
-* GET /health: -> status
-
-* GET /available_models: -> dict[string]
-* POST /select_model: string -> status
 
 * POST /caption: image_file -> list[string]
 
