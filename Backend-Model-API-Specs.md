@@ -8,5 +8,5 @@
 
 ***
 * POST /index: list[image_file] -> status
-* POST /search: string -> list[image_files]
-* POST /search_similar: image_file -> list[image_files]
+* POST /search: string -> list[list[image_file_bytes]]
+* POST /search_similar: image_file -> list[list[image_file_bytes]]
