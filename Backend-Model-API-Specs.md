@@ -7,6 +7,6 @@
 * POST /caption: image_file -> list[string]
 
 ***
-* POST /index: list[image_file] -> status
+* POST /index: list[image_file] -> status_dict
 * POST /search: string -> list[list[image_file_bytes]]
 * POST /search_similar: image_file -> list[list[image_file_bytes]]
